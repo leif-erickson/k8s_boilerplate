@@ -1,0 +1,25 @@
+# Windows / tooling
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# build artifacts
+dist/
+build/
+target/
+*.exe
+*.exe~
+*.dll
+*.pdb
+
+# secrets & local overrides
+k8s/config/secrets/
+.env
+.env.local
+kubeconfig-*.yaml
+*.kubeconfig
+
+# vscode / jetbrains
+.vscode/
+.idea/
